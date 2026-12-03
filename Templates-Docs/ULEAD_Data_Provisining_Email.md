@@ -20,16 +20,13 @@ Along with the data files, you will find a **data dictionary** describing:
 ---
 
 # Important: ULEAD Access and Support
-CTSI is responsible for data provisioning.
 
-For questions related to:
-- ULEAD access
-- Login issues
-- ShareFile access
-- ULEAD functionality
-- Technical troubleshooting
+For questions related to ULEAD functionality, you can contact the **Health IT group**. directly:
 
-please contact the ULEAD support team directly using one of the following resources.
+- **Email:** [dgitresearchit@mednet.ucla.edu](mailto:dgitresearchit@mednet.ucla.edu?subject=Create%20ULEAD%20support%20ticket)
+- **Subject:** Create ULEAD support ticket
+
+Clicking the email address above will open a new message in your default email client with the recipient and subject line already populated.
 
 ## ULEAD Support Resources
 
@@ -72,6 +69,4 @@ This will allow all dataset files to appear.
 ---
 
 ## CTSI Support
-If you believe there is an issue with the **content of the data** that was provisioned (missing records, incorrect cohort selection, questions about variables, etc.), please contact the CTSI team.
-
-For ULEAD access, login, or technical issues, please use the ULEAD support resources listed above.
+If you believe there is an issue with the content of the data provided, such as missing records, an incorrect cohort, or questions about specific variables, please reply to this same email thread. The programmer who worked with you on the request will review your concern and follow up with you.
