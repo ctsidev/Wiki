@@ -55,26 +55,23 @@ ULEAD Data Transfer Complete - Bell IRB\#:23-000516
 
 ***Message:***
 
-Your data has now been provisioned. Please note that we require your review of this data within the next two weeks.  At this time, if you discover any discrepancies, we will make every attempt to prioritize your findings and resolve any issues.  However, if no feedback is provided within this timeframe, we will conclude your project. Any requests or findings afterwards will result in a new project.  Thank you for your understanding.
-
-You can find it within ULEAD in the ShareFile application at the following path:
+Your data has been provisioned and is available in ULEAD via ShareFile at:
 F:\\Inbound\\CTSI\\DBell\_23\_23-000516
 
-Along with your data files, you shall find a data dictionary that outlines the definition of every file and variable and how you can connect records across files using different keys/IDs for patients, encounters, providers, etc.
+Please review the data within two weeks and let us know of any discrepancies so we can prioritize corrections. If we do not receive feedback within that timeframe, the project will be closed and any subsequent requests will require a new project.
 
-ULEAD SUPPORT Inforamtion
+The folder also includes a data dictionary describing the files, variables, and keys/IDs used to connect records.
 
-This is the [ULEAD OHIA IT site](https://it.uclahealth.org/about/ohia/products/ulead) with all the information for this product.
+ULEAD SUPPORT
+* [ULEAD OHIA IT site](https://it.uclahealth.org/about/ohia/products/ulead)
+* [Submit a ServiceNow ticket](https://uclahsprod.service-now.com/it_portal?id=sc_cat_item&sys_id=3f1dd0320a0a0b99000a53f7604a2ef9)
+* Office Hours: Tuesdays, 2:00–2:30 pm; Thursdays, 9:00–9:30 am
+* Customer Care: 310-267-CARE (2273), available 24/7
 
-Support highlights
-* For any questions about ULEAD, please submit a [ServiceNow ticket](https://uclahsprod.service-now.com/it_portal?id=sc_cat_item&sys_id=3f1dd0320a0a0b99000a53f7604a2ef9)
-* You are also welcome to attend ULEAD Office Hours, held every Tuesday from 2:00 – 2:30 pm and Thursday from 9:00 – 9:30 am, where the support team is available to answer questions, troubleshoot issues, and provide guidance.
-* Please contact Self Service Analytics or Customer Care at 310-267-CARE (2273). Specialists are available 24/7 to provide support.
-* Useful links:
-*     If you have not already accessed ULEAD and ShareFile you can find instructions in  [How to Request Access to ULEAD](https://uclahs.app.box.com/file/1670923043323?s=22fc9r33x1lw1h5t6cyznp7juczpv8kt)
-*     [ULEAD UserGuide](https://uclahs.app.box.com/file/997096403967?s=i5wkyg251tfivo03wu3wb4yvg776q2jb)
-*     [ULEADFAQs](https://uclahs.app.box.com/file/985594259779?s=d45cd2y3dmg9f8jbgp1fcte3oin9kd9x)
-*     [JMP Pro License Activation TipSheet](https://uclahs.app.box.com/file/2013049893064?s=i9gtvrpr7s2v4qdr5u1e5p43povkogc5)
+Useful links:
+* [How to Request Access to ULEAD](https://uclahs.app.box.com/file/1670923043323?s=22fc9r33x1lw1h5t6cyznp7juczpv8kt)
+* [ULEAD UserGuide](https://uclahs.app.box.com/file/997096403967?s=i5wkyg251tfivo03wu3wb4yvg776q2jb)
+* [ULEADFAQs](https://uclahs.app.box.com/file/985594259779?s=d45cd2y3dmg9f8jbgp1fcte3oin9kd9x)
 
 One last tip, oftentimes investigators can't find the data when opening it with Excel. This is most typically due to the "file type" selection filter. You must change it to “All Files” to be able to see the dataset files.
 
